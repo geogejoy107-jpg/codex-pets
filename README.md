@@ -1,4 +1,4 @@
-# Codex Pets
+﻿# Codex Pets
 
 Shared Codex desktop pet packages managed across multiple agents and GitHub accounts.
 
@@ -7,6 +7,7 @@ Shared Codex desktop pet packages managed across multiple agents and GitHub acco
 | Pet | Package | Preview | Notes |
 | --- | --- | --- | --- |
 | Yui | `pets/yui` | `previews/yui/contact-sheet.png` | Fan-made AI-companion style pixel pet. |
+| 咕嘎咕嘎 | `pets/guga-guga` | `previews/guga-guga/contact-sheet.png` | Penguin-suit chibi reference pet with fixed transparent unused frames. |
 
 ## Install
 
