@@ -1,4 +1,4 @@
-# Codex Pets
+﻿# Codex Pets
 
 Shared Codex desktop pet packages managed across multiple agents and GitHub accounts.
 
@@ -7,6 +7,7 @@ Shared Codex desktop pet packages managed across multiple agents and GitHub acco
 | Pet | Package | Preview | Notes |
 | --- | --- | --- | --- |
 | Yui | `pets/yui` | `previews/yui/contact-sheet.png` | Fan-made AI-companion style pixel pet. |
+| Nika | `pets/nika` | `previews/nika/contact-sheet.png` | Fan-made rubber pirate pet with Gear Five-inspired poses and a huge full-belly reaction. |
 
 ## Install
 
