@@ -1,0 +1,6 @@
+{
+  "id": "yui",
+  "displayName": "Yui",
+  "description": "A tiny Yui-inspired pixel companion with expressive face animations.",
+  "spritesheetPath": "spritesheet.webp"
+}
